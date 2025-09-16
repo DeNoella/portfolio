@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noella Ange | Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #0a192f; /* dark blue */
+      color: #ccd6f6;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      background: #112240;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    nav h2 {
+      color: #64ffda;
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #ccd6f6;
+      font-weight: 500;
+      transition: 0.3s;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #0a192f;
+      background: #64ffda;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: #64ffda;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #8892b0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 2rem auto;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      background: #112240;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #233554;
+    }
+
+    .profile-text h2 {
+      font-size: 1.8rem;
+      margin-bottom: 0.8rem;
+      color: #64ffda;
+    }
+
+    section {
+      margin-top: 3rem;
+      scroll-margin-top: 80px; /* ensures section isn't hidden under navbar */
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+      color: #64ffda;
+      border-left: 5px solid #64ffda;
+      padding-left: 0.6rem;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      background: #112240;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project-card h3 {
+      margin-bottom: 0.8rem;
+      color: #64ffda;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-card {
+      background: #112240;
+      padding: 1rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .skill-card img {
+      width: 50px;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Testimonies */
+    .testimonies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .testimony-card {
+      background: #112240;
+      padding: 1.5rem;
+      border-radius: 12px;
+      font-style: italic;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #112240;
+      color: #8892b0;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      border-top: 1px solid #233554;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <h2>Ange </h2>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#testimonies">Testimonies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home">
+    <h1>De Noella</h1>
+    <p>Full Stack Developer | Data Enthusiast </p>
+  </header>
+
+  <div class="container">
+    <!-- About -->
+    <section id="about">
+      <div class="profile">
+        <img src="me.jpg" alt="Your Photo"/>
+        <div class="profile-text">
+          <h2>Hello, I'm Noella </h2>
+          <p>
+            I’m passionate about technology, data analytics, and building real-world solutions. 
+            With hands-on experience in Java projects (like Management Systems, Bug Tracking, 
+            and Policy Management), I focus on creating efficient and user-friendly applications. 
+            I’m also diving deep into AI, machine learning, and LLMs to expand my impact.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>🐞 Bug Tracking & Issue Management</h3>
+          <p>Java + JDBC system with analytics dashboards for bug resolution trends, developer performance, and severity tracking.</p>
+        </div>
+        <div class="project-card">
+          <h3>🛡️ Insurance Policy Management</h3>
+          <p>Policy handling, claims, payments, and secure authentication built in Java Swing + PostgreSQL with real-time updates.</p>
+        </div>
+        <div class="project-card">
+          <h3>🏛️ Political Party Membership System</h3>
+          <p>National-level membership management using Hibernate + RMI, with advanced reporting and visualizations.</p>
+        </div>
+        <div class="project-card">
+          <h3>⚡ Fraud Detection Challenge</h3>
+          <p>ML model for detecting fraudulent energy consumption (Zindi competition), leveraging feature engineering and classifiers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" alt="Java">
+          <p>Java Development</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/python.png" alt="Python">
+          <p>Python (ML/AI)</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript">
+          <p>JavaScript</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/postgreesql.png" alt="PostgreSQL">
+          <p>PostgreSQL</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/git.png" alt="Git">
+          <p>Git & GitHub</p>
+        </div>
+        <!-- New Languages -->
+        <div class="skill-card">
+          <img src="https://img.icons8.com/officel/48/php-logo.png" alt="PHP">
+          <p>PHP</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/c-programming.png" alt="C">
+          <p>C </p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/c-sharp-logo.png" alt="C#">
+          <p>C#</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="C++">
+          <p>C++</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonies -->
+    <section id="testimonies">
+      <h2>Testimonies</h2>
+      <div class="testimonies">
+        <div class="testimony-card">
+          “Noella has an exceptional ability to analyze problems and deliver efficient solutions. Her projects stand out for both design and functionality.”
+        </div>
+        <div class="testimony-card">
+          “A true team player and fast learner. Noella adapts quickly and contributes valuable ideas to any project.”
+        </div>
+        <div class="testimony-card">
+          “Her commitment to learning AI and data analytics is inspiring. She has great potential in tech and leadership.”
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        📧 Email: <a href="mailto:angenoella1771@example.com" style="color:#64ffda;">angenoella1771@example.com</a><br>
+        💼 LinkedIn: <a href="#" target="_blank" style="color:#64ffda;">https://www.linkedin.com/in/ange-de-no%C3%ABlla-mutesi-454663248/</a><br>
+        🐙 GitHub: <a href="https://github.com/DeNoella" target="_blank" style="color:#64ffda;">https://github.com/DeNoella</a>
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 De Noella Ange </p>
+  </footer>
+
+  <script>
+    // Scroll Spy: highlight active menu item
+    const sections = document.querySelectorAll("section, header");
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 100;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.remove("active");
+        if (link.getAttribute("href").includes(current)) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
